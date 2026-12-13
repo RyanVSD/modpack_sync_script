@@ -11,7 +11,7 @@ SIDE="${PACKWIZ_SIDE:-server}"
 SKIP=".git .github .gitignore .gitattributes README.md LICENSE LICENSE.md sync.sh"
 BOOTSTRAP_URL="https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest/download/packwiz-installer-bootstrap.jar"
 
-[ -z "$REPO"] && { log "GITHUB_REPO not set"; exit 0; }
+[ -z "$REPO" ] && { log "GITHUB_REPO not set"; exit 0; }
 
 REPO="${REPO#https://github.com/}"; REPO="${REPO#http://github.com/}"
 REPO="${REPO%/}"; REPO="${REPO%.git}"
